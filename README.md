@@ -1,14 +1,16 @@
 # TradePulse | Global Supply Chain Exposure Intelligence
+
+[![CI](https://github.com/Rohith-gargula/TradePulse/actions/workflows/ci.yml/badge.svg)](https://github.com/Rohith-gargula/TradePulse/actions/workflows/ci.yml)
 ## Overview
 An end-to-end data analytics platform that analyses international trade dependency, import concentration and hypothetical supply chain disruptions.
 ## Key Achievements
 - Processed 4,049 real-world international trade records.
 - Successfully retrieved 62 source snapshots through REST APIs.
 - Analysed 4 major economies and 3 critical product categories.
-- Covered five years of historical data (2020–2024).
+- Covered five years of historical data (2020â€“2024).
 - Achieved 60/60 successful data reconciliation checks.
 - Generated 48 comparable exposure scores.
-- Passed 19 automated Python tests.
+- Passed all 20 automated Python tests in GitHub Actions, including PostgreSQL integration.
 ## Technology Stack
 Python | SQL | SQLite | ETL | REST APIs | Data Modelling | Statistical Analysis | JavaScript | Business Intelligence
 ## Business Insights
@@ -17,7 +19,7 @@ The analysis identified US wheat imports as the highest-priority exposure catego
 [Launch Live Dashboard](https://rohith-gargula.github.io/TradePulse/)
 ![Dashboard Preview](docs/dashboard-preview.png)
 ## Architecture
-Data Sources → Python ETL → Data Validation → SQL Warehouse → Business Analytics → Interactive Dashboard
+Data Sources â†’ Python ETL â†’ Data Validation â†’ SQL Warehouse â†’ Business Analytics â†’ Interactive Dashboard
 ## Data Sources
 - UN Comtrade
 - World Bank World Development Indicators
@@ -28,7 +30,7 @@ Data Sources → Python ETL → Data Validation → SQL Warehouse → Business A
 - [Power BI Implementation Guide](docs/POWER_BI.md)
 ## Implementation Status
 Python ETL, SQLite, advanced SQL analytics and the interactive dashboard are implemented and tested.
-PostgreSQL, Apache Airflow and Docker deployment configurations are included.
+PostgreSQL compatibility is verified through automated integration testing. Apache Airflow and Docker deployment configurations are included.
 Exposure scores are screening indicators, not predictions of future disruptions.
 ## Author
 **Rohith Goud Gargula**
