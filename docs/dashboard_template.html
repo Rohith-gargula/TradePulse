@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TradePulse | Import exposure observatory</title>
+<style>
+:root{--ink:#172a38;--muted:#607482;--line:#dce5e9;--paper:#f3f6f7;--teal:#007f78;--blue:#254d67;--amber:#9a531c;--nav:#102d38}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink)}header{background:var(--nav);color:white;padding:28px 5%;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}h1{font-size:30px;line-height:1.15;margin:7px 0 3px;letter-spacing:-.6px}header p{margin:0;color:#bdcdd0;font-size:14px}.eyebrow{font-size:11px;letter-spacing:1.7px;font-weight:700;color:#9be2d4;text-transform:uppercase}.source-tag{border:1px solid #47616b;padding:7px 11px;border-radius:4px;color:#c9e8e4;font-size:12px}main{max-width:1450px;margin:auto;padding:26px 4% 44px}h2{font-size:17px;margin:0 0 4px;letter-spacing:-.2px}h3{font-size:14px;margin:0}p{margin:0 0 12px}.muted{color:var(--muted);font-size:13px}.filters{display:flex;align-items:end;gap:12px;flex-wrap:wrap;background:white;border:1px solid var(--line);border-radius:8px;padding:15px 19px;margin-bottom:16px}.field{display:flex;flex-direction:column;gap:4px;flex:1;min-width:145px}label{font-size:12px;font-weight:650;color:#476271}select,button{font:inherit;border:1px solid #bacbd1;border-radius:5px;color:var(--ink);background:#fff;padding:8px 10px}button{cursor:pointer;font-size:13px;font-weight:600}button:hover{background:#e8f4f1}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #059e92;outline-offset:2px}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.kpi,.panel{background:#fff;border:1px solid var(--line);border-radius:8px}.kpi{padding:16px 18px;min-height:110px}.kpi strong{display:block;font-size:27px;font-weight:720;letter-spacing:-.8px;font-variant-numeric:tabular-nums;margin:5px 0;color:var(--ink)}.kpi span{font-size:12px;color:var(--muted)}.layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:16px;align-items:start}.panel{padding:18px;min-width:0}.tablewrap{overflow:auto;max-height:none;margin-top:12px}table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}th{position:sticky;top:0;background:#f2f6f7;color:#46606d;text-align:left;font-size:11px;padding:10px 8px}td{padding:12px 8px;border-bottom:1px solid #e6ecef;font-variant-numeric:tabular-nums}tr.selected{background:#e7f6f2}td.num,th.num{text-align:right}td button{font-weight:680;border:0;padding:0;text-align:left;background:transparent;color:var(--teal);white-space:normal;max-width:200px}td button:hover{text-decoration:underline;background:none}.meter{width:72px;height:7px;border-radius:4px;background:#dfe8eb;overflow:hidden;display:inline-block;margin-right:6px;vertical-align:middle}.meter i{height:100%;display:block;background:var(--teal)}.bad{color:#94641b}.details{display:flex;flex-direction:column;gap:16px}.segment{padding:12px 0;border-bottom:1px solid var(--line)}.segment:last-child{border-bottom:0}.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin:12px 0}.fact{background:#f1f5f6;padding:10px;border-radius:5px}.fact b{display:block;font-size:17px;color:var(--blue)}.fact span{font-size:11px;color:var(--muted)}.partner-row{display:grid;grid-template-columns:minmax(85px,1.2fr) minmax(40px,1fr) 43px;align-items:center;gap:9px;font-size:12px;margin:8px 0}.track{height:9px;border-radius:2px;background:#e4ebee;overflow:hidden}.track i{display:block;height:100%;background:#356980}.partner-row:first-of-type .track i{background:var(--teal)}.scenario{margin:15px 0 8px;background:#edf6f3;padding:11px;border-radius:5px}.scenario-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.scenario input{width:100%;accent-color:var(--teal);margin:10px 0}.chart{width:100%;height:174px}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;margin-top:6px}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;background:var(--teal)}.note{padding:12px 14px;background:#eef2f4;border-left:3px solid #8a9eab;font-size:12px;color:#48616e;margin:16px 0}.footer{border-top:1px solid var(--line);margin-top:20px;padding-top:16px;font-size:12px;color:var(--muted)}.footer a{color:var(--teal)}.empty{text-align:center;padding:24px;color:var(--muted)}.small{font-size:12px}.quality{padding:6px 9px;border-radius:4px;background:#dcefe9;color:#125f50;font-size:12px;font-weight:650;display:inline-block}.quality.fail{background:#fff0d9;color:#8b5810}
+@media(max-width:1000px){.layout{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){header{padding:22px 4%}main{padding:14px 3%}.filters{padding:12px}.field{min-width:120px}.kpi{padding:12px}.kpi strong{font-size:22px}.panel{padding:13px}.kpis{gap:8px}.layout{gap:10px}}
+</style>
+</head>
+<body>
+<header><div><div class="eyebrow">TradePulse · Portfolio analytics</div><h1>Import exposure observatory</h1><p>Country-level concentration, import shocks and scenario screening</p></div><div class="source-tag" id="source-tag">Historical data snapshot</div></header>
+<main>
+<section class="filters" aria-label="Dashboard filters">
+<div class="field"><label for="year">Year</label><select id="year"></select></div>
+<div class="field"><label for="reporter">Importing economy</label><select id="reporter"></select></div>
+<div class="field"><label for="product">Product group</label><select id="product"></select></div>
+<div class="field"><label for="sort">Sort by</label><select id="sort"><option value="exposure_score">Exposure score</option><option value="stress_loss_usd">Scenario loss</option><option value="world_import_usd">Import value</option><option value="top1_share">Top partner share</option></select></div>
+<button id="reset">Reset filters</button><button id="export">Export filtered CSV</button>
+</section>
+<section class="kpis" aria-label="Selected slice KPIs">
+<div class="kpi"><h3>Reported imports</h3><strong id="k-import">—</strong><span>Selected product groups, nominal USD</span></div>
+<div class="kpi"><h3>Highest exposure score</h3><strong id="k-score">—</strong><span id="k-score-caption">Screening score, not probability</span></div>
+<div class="kpi"><h3>Illustrative scenario loss</h3><strong id="k-stress">—</strong><span id="k-stress-caption">Illustrative loss in passing slices</span></div>
+<div class="kpi"><h3>Validated slices</h3><strong id="k-quality">—</strong><span id="k-quality-caption">Partner values checked against world total</span></div>
+</section>
+<section class="layout">
+<article class="panel">
+<h2>Exposure screening</h2><p class="muted">Select an economy/product pair to investigate its historical signals and partner mix. Scroll the table horizontally on narrow screens.</p>
+<div class="tablewrap"><table><thead><tr><th>Economy · product</th><th class="num">Imports</th><th class="num">YoY</th><th>Largest partner category</th><th class="num">Share</th><th class="num">Score / 100</th><th class="num">Scenario loss</th><th>Quality</th></tr></thead><tbody id="results"></tbody></table></div>
+<p class="muted small" id="table-caption" style="margin-top:10px"></p>
+</article>
+<aside class="details">
+<article class="panel">
+<h2 id="detail-title">Selected exposure</h2><p class="muted" id="detail-sub"></p>
+<div id="detail-body"></div>
+<div class="scenario"><div class="scenario-top"><label for="shock">Top partner import shock</label><b id="shock-pct">30%</b></div><input id="shock" type="range" min="10" max="60" step="5" value="30"><div class="muted small" id="scenario-output"></div></div>
+</article>
+<article class="panel"><h2>Historical exposure and imports</h2><p class="muted">Score is not available in the first year or when data fail quality checks.</p>
+<canvas class="chart" id="trend" aria-label="Historical exposure score" role="img"></canvas><div class="legend"><span><i></i>Exposure score</span><span id="trend-caption"></span></div>
+<div id="history"></div></article>
+</aside>
+</section>
+<div class="note"><b>Interpretation:</b> Screening scores blend partner concentration, largest-category dependency and recent nominal import decline. A higher score identifies a pair to investigate; it does not predict disruptions. Scenario assumes an isolated reduction in the top reported partner category with no replacement or price response. Reported partner categories are not individual suppliers.</div>
+<div class="footer"><b>Sources:</b> UN Comtrade annual merchandise imports (HS as reported); World Bank World Development Indicators (inflation and GDP growth). <a href="https://comtradeplus.un.org/">UN Comtrade</a> · <a href="https://data.worldbank.org/">World Bank</a>. <span id="provenance"></span> Transformed aggregates only. See README for calculation and data limitations.</div>
+</main>
+<script type="application/json" id="dataset">__TRADEPULSE_DATA__</script>
+<script>
+"use strict";
+const {metrics,partners,summary,sensitivity}=JSON.parse(document.getElementById("dataset").textContent);
+const $=id=>document.getElementById(id);
+const esc=x=>String(x??"—").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=x=>x==null?"—":new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",notation:"compact",maximumFractionDigits:2}).format(x);
+const pct=x=>x==null?"—":(x*100).toFixed(1)+"%";
+const num=x=>x==null?"—":Number(x).toFixed(1);
+const key=m=>[m.iso3,m.hs_code,m.year].join("|");
+const shock=()=>Number($("shock").value)/100;
+const scenario=m=>m.stress_loss_usd==null?null:m.stress_loss_usd*shock()/0.3;
+let active=null, filtered=[];
+function opts(el,items,all){el.innerHTML=(all?'<option value="">All</option>':"")+items.map(([v,t])=>'<option value="'+esc(v)+'">'+esc(t)+'</option>').join("")}
+opts($("year"),[...new Set(metrics.map(m=>m.year))].sort((a,b)=>b-a).map(y=>[y,y]),false);
+opts($("reporter"),[...new Map(metrics.map(m=>[m.iso3,m.reporter_name]))],true);
+opts($("product"),[...new Map(metrics.map(m=>[m.hs_code,m.product_name]))],true);
+$("source-tag").textContent=summary.first_year+"–"+summary.latest_year+" · "+summary.slices+" country/product/year slices";
+$("provenance").textContent=summary.source_rows.toLocaleString()+" source trade rows processed; snapshot built "+summary.generated_at_utc.slice(0,10)+" UTC.";
+function sum(xs){return xs.length?xs.reduce((a,b)=>a+b,0):null}
+function filter(){
+ filtered=metrics.filter(m=>m.year==Number($("year").value)&&(!$("reporter").value||m.iso3===$("reporter").value)&&(!$("product").value||m.hs_code===$("product").value));
+ const sort=$("sort").value;filtered.sort((a,b)=>(b[sort]??-Infinity)-(a[sort]??-Infinity));
+ if(!filtered.find(m=>key(m)===active))active=filtered[0]?key(filtered[0]):null;
+ const good=filtered.filter(m=>m.quality_status==="PASS"), scores=filtered.filter(m=>m.exposure_score!=null).sort((a,b)=>b.exposure_score-a.exposure_score);
+ $("k-import").textContent=money(sum(filtered.map(m=>m.world_import_usd).filter(x=>x!=null)));
+ $("k-score").textContent=scores.length?num(scores[0].exposure_score):"—";
+ $("k-score-caption").textContent=scores.length?scores[0].reporter_name+" · "+scores[0].hs_code:"No comparable prior year / quality failure";
+ $("k-stress").textContent=money(sum(good.map(scenario).filter(x=>x!=null)));
+ $("k-stress-caption").textContent=(shock()*100).toFixed(0)+"% isolated top partner shock; passing slices";
+ $("k-quality").textContent=good.length+" / "+filtered.length;
+ $("k-quality-caption").textContent=scores.length+" scored · "+(filtered.length-good.length)+" quality exclusions";
+ $("results").innerHTML=filtered.length?filtered.map(m=>'<tr class="'+(key(m)===active?"selected":"")+'"><td><button data-key="'+esc(key(m))+'" aria-label="Inspect '+esc(m.reporter_name+" "+m.product_name)+'">'+esc(m.reporter_name)+'</button><br><span class="muted small">'+esc(m.product_name)+' · '+esc(m.hs_code)+'</span></td><td class="num">'+money(m.world_import_usd)+'</td><td class="num '+(m.yoy_change<0?"bad":"")+'">'+pct(m.yoy_change)+'</td><td>'+esc(m.top_partner)+'</td><td class="num">'+pct(m.top1_share)+'</td><td class="num">'+(m.exposure_score==null?"—":'<span class="meter"><i style="width:'+Math.min(100,m.exposure_score)+'%"></i></span>'+num(m.exposure_score))+'</td><td class="num">'+money(scenario(m))+'</td><td><span class="quality '+(m.quality_status==="PASS"?"":"fail")+'">'+esc(m.quality_status)+'</span></td></tr>').join(""):'<tr><td class="empty" colspan="8">No matching exposure slices.</td></tr>';
+ $("table-caption").textContent=filtered.length+" slices · USD values shown in nominal terms · score withheld when prior year or quality checks are unavailable";
+ for(const b of $("results").querySelectorAll("button[data-key]"))b.addEventListener("click",()=>{active=b.dataset.key;filter()});
+ details();
+}
+function details(){
+ const m=filtered.find(m=>key(m)===active);
+ $("shock-pct").textContent=(shock()*100).toFixed(0)+"%";
+ if(!m){$("detail-title").textContent="No selection";$("detail-sub").textContent="Modify the filters."; $("detail-body").innerHTML="";$("scenario-output").textContent="—";$("history").innerHTML="";draw([]);return}
+ $("detail-title").textContent=m.reporter_name+" · "+m.hs_code;
+ $("detail-sub").textContent=m.product_name+" · "+m.year;
+ const p=partners.filter(p=>p.iso3===m.iso3&&p.hs_code===m.hs_code&&p.year===m.year);
+ const residual=Math.max(0,1-p.reduce((a,b)=>a+b.partner_share,0));
+ const bars=p.concat(residual>0.00001?[{partner_name:"Other categories",partner_share:residual}]:[]).map(r=>'<div class="partner-row"><span>'+esc(r.partner_name)+'</span><span class="track"><i style="width:'+Math.min(100,r.partner_share*100)+'%"></i></span><b>'+pct(r.partner_share)+'</b></div>').join("");
+ $("detail-body").innerHTML='<div class="facts"><div class="fact"><b>'+num(m.hhi==null?null:m.hhi*10000)+'</b><span>HHI (0–10,000)</span></div><div class="fact"><b>'+pct(m.top3_share)+'</b><span>Top three partner share</span></div><div class="fact"><b>'+num(m.inflation_pct)+(m.inflation_pct==null?"":"%")+'</b><span>Reporter CPI inflation</span></div><div class="fact"><b>'+num(m.gdp_growth_pct)+(m.gdp_growth_pct==null?"":"%")+'</b><span>Reporter GDP growth</span></div></div><h3>Reported partner-category mix</h3><p class="muted small">Five largest shares + remaining categories; normalized by non-world partner total.</p>'+(bars||'<p class="muted">Partner mix withheld due to unavailable or unreconciled data.</p>');
+ const rob=sensitivity.find(r=>r.iso3===m.iso3&&r.hs_code===m.hs_code&&r.year===m.year);
+ if(rob)$("detail-body").insertAdjacentHTML("beforeend",'<div class="segment"><h3>Priority sensitivity</h3><div class="muted small">Across scored pairs in the latest year: baseline rank '+rob.baseline_rank+' · concentration-heavy '+rob.concentration_heavy_rank+' · decline-heavy '+rob.recent_decline_heavy_rank+'.</div></div>');
+ $("scenario-output").textContent=scenario(m)==null?"Scenario unavailable for this slice":money(scenario(m))+" illustrative reduction · "+pct(m.stress_loss_share*shock()/0.3)+" of reported imports";
+ const h=metrics.filter(x=>x.iso3===m.iso3&&x.hs_code===m.hs_code).sort((a,b)=>a.year-b.year);
+ draw(h);$("trend-caption").textContent=m.reporter_name+" · "+m.hs_code;
+ $("history").innerHTML='<div class="tablewrap"><table><thead><tr><th>Year</th><th class="num">Imports</th><th class="num">YoY</th><th class="num">Score</th></tr></thead><tbody>'+h.map(x=>'<tr><td>'+x.year+'</td><td class="num">'+money(x.world_import_usd)+'</td><td class="num">'+pct(x.yoy_change)+'</td><td class="num">'+num(x.exposure_score)+'</td></tr>').join("")+'</tbody></table></div>';
+}
+function draw(h){
+ const c=$("trend"),w=Math.max(230,c.clientWidth),height=174,dpr=window.devicePixelRatio||1;
+ c.width=w*dpr;c.height=height*dpr;const ctx=c.getContext("2d");ctx.scale(dpr,dpr);
+ const left=34,right=16,top=10,bottom=28;const X=i=>left+(i/(Math.max(1,h.length-1)))*(w-left-right),Y=v=>height-bottom-v*(height-bottom-top)/100;
+ ctx.font="11px system-ui";ctx.fillStyle="#607482";ctx.strokeStyle="#dce5e9";
+ for(const v of [0,25,50,75,100]){ctx.beginPath();ctx.moveTo(left,Y(v));ctx.lineTo(w-right,Y(v));ctx.stroke();ctx.fillText(v,3,Y(v)+4)}
+ h.forEach((m,i)=>{ctx.textAlign="center";ctx.fillText(m.year,X(i),height-6)});
+ ctx.strokeStyle="#007f78";ctx.lineWidth=2.5;ctx.beginPath();let started=false;
+ h.forEach((m,i)=>{if(m.exposure_score==null){started=false;return}if(!started){ctx.moveTo(X(i),Y(m.exposure_score));started=true}else ctx.lineTo(X(i),Y(m.exposure_score))});ctx.stroke();
+ ctx.fillStyle="#007f78";h.forEach((m,i)=>{if(m.exposure_score!=null){ctx.beginPath();ctx.arc(X(i),Y(m.exposure_score),4,0,Math.PI*2);ctx.fill()}});
+}
+for(const id of ["year","reporter","product","sort"])$(id).addEventListener("change",filter);
+$("shock").addEventListener("input",filter);
+$("reset").addEventListener("click",()=>{$("year").value=summary.latest_year;$("reporter").value="";$("product").value="";$("sort").value="exposure_score";$("shock").value=30;active=null;filter()});
+$("export").addEventListener("click",()=>{if(!filtered.length)return;const cols=[...Object.keys(filtered[0]),"selected_shock_pct","selected_scenario_loss_usd"];const csv=[cols.join(","),...filtered.map(m=>cols.map(k=>{let v=k==="selected_shock_pct"?shock()*100:k==="selected_scenario_loss_usd"?scenario(m):m[k];let s=String(v??"");if(typeof v==="string"&&/^[=+\-@]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}).join(","))].join("\r\n");const url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));const a=document.createElement("a");a.href=url;a.download="tradepulse-filtered.csv";a.click();URL.revokeObjectURL(url)});
+window.addEventListener("resize",()=>{const m=filtered.find(x=>key(x)===active);draw(m?metrics.filter(x=>x.iso3===m.iso3&&x.hs_code===m.hs_code).sort((a,b)=>a.year-b.year):[])});
+filter();
+</script>
+</body>
+</html>

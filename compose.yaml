@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: tradepulse
+      POSTGRES_USER: tradepulse
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a unique password in .env}
+    volumes:
+      - warehouse:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tradepulse -d tradepulse"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+  etl:
+    build: .
+    environment:
+      TRADEPULSE_DSN: postgresql://tradepulse:${POSTGRES_PASSWORD}@db:5432/tradepulse
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - .:/app
+volumes:
+  warehouse:

@@ -1,0 +1,36 @@
+# TradePulse | Global Supply Chain Exposure Intelligence
+## Overview
+An end-to-end data analytics platform that analyses international trade dependency, import concentration and hypothetical supply chain disruptions.
+## Key Achievements
+- Processed 4,049 real-world international trade records.
+- Successfully retrieved 62 source snapshots through REST APIs.
+- Analysed 4 major economies and 3 critical product categories.
+- Covered five years of historical data (2020–2024).
+- Achieved 60/60 successful data reconciliation checks.
+- Generated 48 comparable exposure scores.
+- Passed 19 automated Python tests.
+## Technology Stack
+Python | SQL | SQLite | ETL | REST APIs | Data Modelling | Statistical Analysis | JavaScript | Business Intelligence
+## Business Insights
+The analysis identified US wheat imports as the highest-priority exposure category, with a screening score of 85.06/100 and 90.7% dependency on its largest reported trading partner category.
+## Interactive Dashboard
+[Launch Live Dashboard](https://rohith-gargula.github.io/TradePulse/)
+![Dashboard Preview](docs/dashboard-preview.png)
+## Architecture
+Data Sources → Python ETL → Data Validation → SQL Warehouse → Business Analytics → Interactive Dashboard
+## Data Sources
+- UN Comtrade
+- World Bank World Development Indicators
+## Documentation
+- [Technical Architecture and Methodology](TECHNICAL_README.md)
+- [Measured Analytical Findings](docs/measured_findings.md)
+- [Data Dictionary](docs/DATA_DICTIONARY.md)
+- [Power BI Implementation Guide](docs/POWER_BI.md)
+## Implementation Status
+Python ETL, SQLite, advanced SQL analytics and the interactive dashboard are implemented and tested.
+PostgreSQL, Apache Airflow and Docker deployment configurations are included.
+Exposure scores are screening indicators, not predictions of future disruptions.
+## Author
+**Rohith Goud Gargula**
+MSc Data Analytics and Artificial Intelligence
+[LinkedIn](https://www.linkedin.com/in/rohith-gargula/)
