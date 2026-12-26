@@ -35,4 +35,6 @@ Exposure scores are screening indicators, not predictions of future disruptions.
 ## Author
 **Rohith Goud Gargula**
 MSc Data Analytics and Artificial Intelligence
-[LinkedIn](https://www.linkedin.com/in/rohith-gargula/)
+[LinkedIn](https://www.linkedin.com/in/rohith-gargula/)## License
+The original software code and documentation are licensed under the [MIT License](LICENSE), to the extent that the project author holds the relevant rights.
+Third-party datasets are excluded from this software license and remain subject to their respective source terms.
