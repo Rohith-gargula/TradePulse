@@ -7,7 +7,7 @@ An end-to-end data analytics platform that analyses international trade dependen
 - Processed 4,049 real-world international trade records.
 - Successfully retrieved 62 source snapshots through REST APIs.
 - Analysed 4 major economies and 3 critical product categories.
-- Covered five years of historical data (2020â€“2024).
+- Covered five years of historical data (2020–2024).
 - Achieved 60/60 successful data reconciliation checks.
 - Generated 48 comparable exposure scores.
 - Passed all 20 automated Python tests in GitHub Actions, including PostgreSQL integration.
@@ -19,7 +19,7 @@ The analysis identified US wheat imports as the highest-priority exposure catego
 [Launch Live Dashboard](https://rohith-gargula.github.io/TradePulse/)
 ![Dashboard Preview](docs/dashboard-preview.png)
 ## Architecture
-Data Sources â†’ Python ETL â†’ Data Validation â†’ SQL Warehouse â†’ Business Analytics â†’ Interactive Dashboard
+Data Sources → Python ETL → Data Validation → SQL Warehouse → Business Analytics → Interactive Dashboard
 ## Data Sources
 - UN Comtrade
 - World Bank World Development Indicators
@@ -35,6 +35,8 @@ Exposure scores are screening indicators, not predictions of future disruptions.
 ## Author
 **Rohith Goud Gargula**
 MSc Data Analytics and Artificial Intelligence
-[LinkedIn](https://www.linkedin.com/in/rohith-gargula/)## License
+[LinkedIn](https://www.linkedin.com/in/rohith-gargula/)
+
+## License
 The original software code and documentation are licensed under the [MIT License](LICENSE), to the extent that the project author holds the relevant rights.
 Third-party datasets are excluded from this software license and remain subject to their respective source terms.
