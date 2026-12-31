@@ -1,5 +1,7 @@
 # TradePulse | Global Supply Chain Exposure Intelligence
 
+![TradePulse project cover](https://raw.githubusercontent.com/Rohith-gargula/Rohith-gargula/main/gallery/TradePulse-cover.svg)
+
 [![CI](https://github.com/Rohith-gargula/TradePulse/actions/workflows/ci.yml/badge.svg)](https://github.com/Rohith-gargula/TradePulse/actions/workflows/ci.yml)
 ## Overview
 An end-to-end data analytics platform that analyses international trade dependency, import concentration and hypothetical supply chain disruptions.
@@ -17,7 +19,12 @@ Python | SQL | SQLite | ETL | REST APIs | Data Modelling | Statistical Analysis 
 The analysis identified US wheat imports as the highest-priority exposure category, with a screening score of 85.06/100 and 90.7% dependency on its largest reported trading partner category.
 ## Interactive Dashboard
 [Launch Live Dashboard](https://rohith-gargula.github.io/TradePulse/)
+<details>
+<summary>View Dashboard Preview</summary>
+
 ![Dashboard Preview](docs/dashboard-preview.png)
+
+</details>
 ## Architecture
 Data Sources → Python ETL → Data Validation → SQL Warehouse → Business Analytics → Interactive Dashboard
 ## Data Sources
